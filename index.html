@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no" />
+  <title>Happy Birthday ❤️</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Lato:wght@300;400&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <div id="landing-screen" class="screen active">
+    <div class="landing-bg"></div>
+    <div class="floating-hearts" id="floatingHearts"></div>
+
+    <div class="landing-content">
+      <div class="title-wrap">
+        <h1 class="main-title">Happy Birthday</h1>
+        <span class="heart-pulse">❤️</span>
+      </div>
+      <p class="subtitle">you are so old</p>
+      <button class="start-btn" id="startBtn">Begin ✨</button>
+    </div>
+
+    <button class="music-btn" id="musicBtn" title="Toggle music">♪</button>
+  </div>
+
+  <div id="game-screen" class="screen">
+    <canvas id="gameCanvas"></canvas>
+
+    <div class="hud">
+      <div class="hud-memories">
+        <span id="memoryCount">0</span> / <span id="memoryTotal">?</span> memories
+      </div>
+    </div>
+
+    <button class="music-btn" id="musicBtnGame" title="Toggle music">♪</button>
+  </div>
+
+  
+  <div id="photo-overlay" class="photo-overlay hidden">
+    <div class="photo-frame" id="photoFrame">
+      <img id="revealImg" src="" alt="Memory" />
+      <div class="photo-caption" id="photoCaption"></div>
+    </div>
+  </div>
+
+  <canvas id="confettiCanvas"></canvas>
+
+  <div id="end-screen" class="screen">
+    <div class="landing-bg end-bg"></div>
+    <div class="floating-hearts" id="floatingHeartsEnd"></div>
+
+    <div class="landing-content">
+      <div class="title-wrap">
+        <h1 class="main-title">Happy Birthday</h1>
+        <span class="heart-pulse big">❤️</span>
+      </div>
+      <p class="subtitle end-message">
+        These are just a few memories i like<br/>
+        You make me proud everyday,<br/>
+        I love you more than words can say. 
+      </p>
+      <button class="start-btn replay-btn" id="replayBtn">Play Again ↺</button>
+    </div>
+  </div>
+
+  <audio id="bgMusic" loop>
+    <source src="music/background.mp3" type="audio/mpeg" />
+  </audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
